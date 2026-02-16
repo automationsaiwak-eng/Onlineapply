@@ -1,0 +1,75 @@
+/* assets/css/style.css */
+
+:root {
+    --gov-blue: #003366;
+    --gov-green: #2e7d32;
+    --gov-light-bg: #f0f4f8;
+}
+
+body {
+    background-color: var(--gov-light-bg);
+}
+
+.card {
+    border: none;
+    border-radius: 12px !important;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.btn-primary {
+    background-color: var(--gov-blue);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #002244;
+}
+
+.btn-success {
+    background-color: var(--gov-green);
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #1b5e20;
+}
+
+.navbar-gov .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-gov .nav-link:hover {
+    color: #ffd700 !important; /* Gold hover effect */
+}
+
+/* Custom shadow for containers */
+.gov-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+main > div {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        position: relative;
+        min-height: auto;
+    }
+    .content {
+        margin-left: 0;
+    }
+}
